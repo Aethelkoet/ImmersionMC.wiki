@@ -1,0 +1,3 @@
+Immersion is a minecraft mod built in MCreator designed to fill in gaps in Minecraft, whether that is new workstations, foods, recipes, etc. The Mod currently adds over 2 dozen blocks, several enchantments, several weapon types, & a bunch more.
+
+In this wiki, you will find pages for each thing added by the mod, aswell as indepth explanations for how they work, how to make them in-game & how to use them effectively.
